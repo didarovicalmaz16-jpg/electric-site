@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<title>Электр қауіпсіздігі</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 60px;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1e293b;
+    margin: 15px;
+    padding: 20px;
+    width: 260px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    background: #334155;
+}
+
+.content {
+    display: none;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>⚡ Электр қауіпсіздігі</h1>
+    <p>Батырманы бас → толық ақпарат ашылады</p>
+</header>
+
+<div class="container">
+
+<div class="card" onclick="toggle(this)">
+    <h3>⚠️ Электр қауіптілігі</h3>
+    <div class="content">
+        Электр тогы адам ағзасына өте қауіпті әсер етеді.
+        Ол жүрек жұмысына әсер етіп, тоқтап қалуына әкелуі мүмкін.
+        Сонымен қатар, ауыр күйік жарақаттарын тудырады.
+        Қысқа тұйықталу өрттің негізгі себептерінің бірі.
+    </div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+    <h3>🏠 Үйдегі қауіпсіздік</h3>
+    <div class="content">
+        Электр құралдарын су қолмен ұстауға болмайды.
+        Зақымдалған сымдарды бірден ауыстыру керек.
+        Розеткаға бөгде заттарды салу өте қауіпті.
+        Құралдарды пайдаланбағанда міндетті түрде тоқтан ажырату қажет.
+    </div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+    <h3>🏫 Мектептегі ережелер</h3>
+    <div class="content">
+        Мұғалімнің рұқсатынсыз электр құралдарын қосуға болмайды.
+        Сымдарға және ашық ток көздеріне қол тигізбеу керек.
+        Қауіпсіздік нұсқаулығын қатаң сақтау қажет.
+        Кез келген ақауды дереу мұғалімге хабарлау керек.
+    </div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+    <h3>🚨 Қауіпті жағдайда</h3>
+    <div class="content">
+        Ең алдымен электр көзін ажырату қажет.
+        Зардап шеккен адамға жалаң қолмен жақындамау керек.
+        Дереу үлкендерді немесе мамандарды шақыру керек.
+        Жедел жәрдем қызметіне хабар беру қажет.
+    </div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+    <h3>❌ Тыйым салынатын әрекеттер</h3>
+    <div class="content">
+        Су жанында электр құралдарын қолдануға болмайды.
+        Жалаң сымдарға қол тигізу өте қауіпті.
+        Электр құрылғыларын өз бетімен жөндеу тыйым салынады.
+        Қауіпсіздік ережелерін елемеу ауыр зардаптарға әкеледі.
+    </div>
+</div>
+
+<div class="card" onclick="toggle(this)">
+    <h3>✅ Қорытынды</h3>
+    <div class="content">
+        Электр қауіпсіздігін сақтау – әр адамның міндеті.
+        Қарапайым ережелерді сақтау арқылы өмірді қорғауға болады.
+        Әрқашан сақ бол және қауіпсіздікті бірінші орынға қой!
+    </div>
+</div>
+
+</div>
+
+<footer>
+    ⚡ Қауіпсіздік – өмір кепілі
+</footer>
+
+<script>
+function toggle(card) {
+    let content = card.querySelector(".content");
+    content.style.display = content.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+  </html>
